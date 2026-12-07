@@ -1,0 +1,53 @@
+/* style.css — page chrome for "Wren and the Tide-Lamp". The game itself is painted on canvas. */
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; }
+body {
+  background: #14100b;
+  color: #f4ead0;
+  font-family: Georgia, 'Times New Roman', serif;
+  min-height: 100vh;
+}
+.shell {
+  max-width: 1320px;
+  margin: 0 auto;
+  padding: 18px 20px 28px;
+}
+.masthead h1 {
+  margin: 0 0 4px;
+  font-size: 28px;
+  letter-spacing: 0.5px;
+  color: #ffd76a;
+}
+.tagline {
+  margin: 0 0 14px;
+  font-style: italic;
+  color: #d8c9a8;
+  font-size: 15px;
+}
+.stage {
+  /* Keep the whole 1280x800 canvas inside the viewport height (the satchel
+     strip at its bottom must stay clickable, not below the fold). */
+  width: min(100%, calc((100vh - 195px) * 1.6));
+  margin: 0 auto;
+  border: 2px solid #6b5b40;
+  border-radius: 10px;
+  overflow: hidden;
+  background: #241c14;
+  box-shadow: 0 12px 40px rgba(0, 0, 0, 0.55);
+}
+#game {
+  display: block;
+  width: 100%;
+  height: auto;
+  cursor: default;
+}
+.status {
+  margin: 12px 2px 4px;
+  font-size: 16px;
+  color: #ffd9a0;
+}
+.help {
+  margin: 4px 2px 0;
+  font-size: 13px;
+  color: #a89878;
+}

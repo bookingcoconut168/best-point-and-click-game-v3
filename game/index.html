@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Wren and the Tide-Lamp — a point-and-click game</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main class="shell">
+  <header class="masthead">
+    <h1>Wren and the Tide-Lamp</h1>
+    <p class="tagline">A cosy bookshop on Tide Street, at dusk. Light the brass tide-lamp before dawn, so the ferry can find the pier.</p>
+  </header>
+  <div class="stage">
+    <canvas id="game" width="1280" height="800" aria-label="Wren and the Tide-Lamp: a point-and-click game"></canvas>
+  </div>
+  <p id="status" class="status">Light the tide-lamp before dawn. The ferry is waiting out on black water.</p>
+  <p class="help">Click a hotspot to use it. Click an object in the satchel, then click where to use it. Keys: 1–4 select an object · Tab cycles hotspots · Enter uses the focused one · Esc puts an object away · R restarts · M mutes.</p>
+</main>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
